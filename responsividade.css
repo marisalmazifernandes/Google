@@ -1,0 +1,54 @@
+/* Telas até 768px (tablet e celular em paisagem) */
+@media (max-width: 768px) {
+    .borda1 {
+        width: 80%;
+    }
+
+    .banner {
+        max-width: 70%;
+    }
+}
+
+/* Telas até 480px (celulares) */
+@media (max-width: 480px) {
+    nav {
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    .login {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+
+    .banner {
+        max-width: 90%;
+    }
+
+    .borda1 {
+        width: 90%;
+        height: 36px;
+        font-size: 12px;
+    }
+
+    .lupa {
+        width: 16px;
+        height: 16px;
+    }
+
+    .borda {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .footer {
+        font-size: 12px;
+        padding: 10px 15px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
